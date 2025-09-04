@@ -19,10 +19,21 @@ namespace SistemaHamburgueria
 
         private void groupBox1_Enter(object sender, EventArgs e)
         {
-
+            cmbOpcaoHam.SelectedIndex = -1;
+            txtValorPedido.Clear();
+            txtValorOpcionais.Clear();
+            chkCostelaDesfiada.Checked = false;
+            chkFrangoDesfiado.Checked = false;
+            chkMolhoBarbecue.Checked = false;
+            chkQueijoSuico.Checked = false;
         }
 
         private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnCalcular_Click(object sender, EventArgs e)
         {
 
         }

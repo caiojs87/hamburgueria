@@ -36,15 +36,15 @@
             this.lblPesquisar = new System.Windows.Forms.Label();
             this.lblCodigo = new System.Windows.Forms.Label();
             this.dgvPedido = new System.Windows.Forms.DataGridView();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
-            this.checkBox2 = new System.Windows.Forms.CheckBox();
-            this.checkBox3 = new System.Windows.Forms.CheckBox();
-            this.checkBox4 = new System.Windows.Forms.CheckBox();
+            this.chkQueijoSuico = new System.Windows.Forms.CheckBox();
+            this.chkCostelaDesfiada = new System.Windows.Forms.CheckBox();
+            this.chkFrangoDesfiado = new System.Windows.Forms.CheckBox();
+            this.chkMolhoBarbecue = new System.Windows.Forms.CheckBox();
             this.grpOpcionais = new System.Windows.Forms.GroupBox();
             this.txtCodigo = new System.Windows.Forms.TextBox();
             this.txtTotal = new System.Windows.Forms.TextBox();
-            this.txtPedido = new System.Windows.Forms.TextBox();
-            this.txtOpcionais = new System.Windows.Forms.TextBox();
+            this.txtValorPedido = new System.Windows.Forms.TextBox();
+            this.txtValorOpcionais = new System.Windows.Forms.TextBox();
             this.txtPesquisar = new System.Windows.Forms.TextBox();
             this.btnSair = new System.Windows.Forms.Button();
             this.btnCalcular = new System.Windows.Forms.Button();
@@ -125,51 +125,52 @@
             this.dgvPedido.Size = new System.Drawing.Size(408, 150);
             this.dgvPedido.TabIndex = 10;
             // 
-            // checkBox1
+            // chkQueijoSuico
             // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(6, 19);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(15, 14);
-            this.checkBox1.TabIndex = 11;
-            this.checkBox1.UseVisualStyleBackColor = true;
+            this.chkQueijoSuico.AutoSize = true;
+            this.chkQueijoSuico.Location = new System.Drawing.Point(6, 19);
+            this.chkQueijoSuico.Name = "chkQueijoSuico";
+            this.chkQueijoSuico.Size = new System.Drawing.Size(84, 17);
+            this.chkQueijoSuico.TabIndex = 11;
+            this.chkQueijoSuico.Text = "Queijo suiço";
+            this.chkQueijoSuico.UseVisualStyleBackColor = true;
             // 
-            // checkBox2
+            // chkCostelaDesfiada
             // 
-            this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(6, 42);
-            this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(80, 17);
-            this.checkBox2.TabIndex = 12;
-            this.checkBox2.Text = "checkBox2";
-            this.checkBox2.UseVisualStyleBackColor = true;
+            this.chkCostelaDesfiada.AutoSize = true;
+            this.chkCostelaDesfiada.Location = new System.Drawing.Point(6, 42);
+            this.chkCostelaDesfiada.Name = "chkCostelaDesfiada";
+            this.chkCostelaDesfiada.Size = new System.Drawing.Size(104, 17);
+            this.chkCostelaDesfiada.TabIndex = 12;
+            this.chkCostelaDesfiada.Text = "Costela desfiada";
+            this.chkCostelaDesfiada.UseVisualStyleBackColor = true;
             // 
-            // checkBox3
+            // chkFrangoDesfiado
             // 
-            this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(6, 65);
-            this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(80, 17);
-            this.checkBox3.TabIndex = 13;
-            this.checkBox3.Text = "checkBox3";
-            this.checkBox3.UseVisualStyleBackColor = true;
+            this.chkFrangoDesfiado.AutoSize = true;
+            this.chkFrangoDesfiado.Location = new System.Drawing.Point(6, 65);
+            this.chkFrangoDesfiado.Name = "chkFrangoDesfiado";
+            this.chkFrangoDesfiado.Size = new System.Drawing.Size(102, 17);
+            this.chkFrangoDesfiado.TabIndex = 13;
+            this.chkFrangoDesfiado.Text = "Frango desfiado";
+            this.chkFrangoDesfiado.UseVisualStyleBackColor = true;
             // 
-            // checkBox4
+            // chkMolhoBarbecue
             // 
-            this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(6, 88);
-            this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(80, 17);
-            this.checkBox4.TabIndex = 14;
-            this.checkBox4.Text = "checkBox4";
-            this.checkBox4.UseVisualStyleBackColor = true;
+            this.chkMolhoBarbecue.AutoSize = true;
+            this.chkMolhoBarbecue.Location = new System.Drawing.Point(6, 88);
+            this.chkMolhoBarbecue.Name = "chkMolhoBarbecue";
+            this.chkMolhoBarbecue.Size = new System.Drawing.Size(103, 17);
+            this.chkMolhoBarbecue.TabIndex = 14;
+            this.chkMolhoBarbecue.Text = "Molho barbecue";
+            this.chkMolhoBarbecue.UseVisualStyleBackColor = true;
             // 
             // grpOpcionais
             // 
-            this.grpOpcionais.Controls.Add(this.checkBox1);
-            this.grpOpcionais.Controls.Add(this.checkBox4);
-            this.grpOpcionais.Controls.Add(this.checkBox2);
-            this.grpOpcionais.Controls.Add(this.checkBox3);
+            this.grpOpcionais.Controls.Add(this.chkQueijoSuico);
+            this.grpOpcionais.Controls.Add(this.chkMolhoBarbecue);
+            this.grpOpcionais.Controls.Add(this.chkCostelaDesfiada);
+            this.grpOpcionais.Controls.Add(this.chkFrangoDesfiado);
             this.grpOpcionais.Location = new System.Drawing.Point(48, 232);
             this.grpOpcionais.Name = "grpOpcionais";
             this.grpOpcionais.Size = new System.Drawing.Size(200, 150);
@@ -192,19 +193,19 @@
             this.txtTotal.Size = new System.Drawing.Size(100, 20);
             this.txtTotal.TabIndex = 17;
             // 
-            // txtPedido
+            // txtValorPedido
             // 
-            this.txtPedido.Location = new System.Drawing.Point(248, 84);
-            this.txtPedido.Name = "txtPedido";
-            this.txtPedido.Size = new System.Drawing.Size(100, 20);
-            this.txtPedido.TabIndex = 18;
+            this.txtValorPedido.Location = new System.Drawing.Point(248, 84);
+            this.txtValorPedido.Name = "txtValorPedido";
+            this.txtValorPedido.Size = new System.Drawing.Size(100, 20);
+            this.txtValorPedido.TabIndex = 18;
             // 
-            // txtOpcionais
+            // txtValorOpcionais
             // 
-            this.txtOpcionais.Location = new System.Drawing.Point(402, 84);
-            this.txtOpcionais.Name = "txtOpcionais";
-            this.txtOpcionais.Size = new System.Drawing.Size(100, 20);
-            this.txtOpcionais.TabIndex = 19;
+            this.txtValorOpcionais.Location = new System.Drawing.Point(402, 84);
+            this.txtValorOpcionais.Name = "txtValorOpcionais";
+            this.txtValorOpcionais.Size = new System.Drawing.Size(100, 20);
+            this.txtValorOpcionais.TabIndex = 19;
             // 
             // txtPesquisar
             // 
@@ -230,6 +231,7 @@
             this.btnCalcular.TabIndex = 22;
             this.btnCalcular.Text = "Calcular";
             this.btnCalcular.UseVisualStyleBackColor = true;
+            this.btnCalcular.Click += new System.EventHandler(this.btnCalcular_Click);
             // 
             // btnSalvar
             // 
@@ -249,8 +251,8 @@
             this.Controls.Add(this.btnCalcular);
             this.Controls.Add(this.btnSair);
             this.Controls.Add(this.txtPesquisar);
-            this.Controls.Add(this.txtOpcionais);
-            this.Controls.Add(this.txtPedido);
+            this.Controls.Add(this.txtValorOpcionais);
+            this.Controls.Add(this.txtValorPedido);
             this.Controls.Add(this.txtTotal);
             this.Controls.Add(this.txtCodigo);
             this.Controls.Add(this.grpOpcionais);
@@ -282,15 +284,15 @@
         private System.Windows.Forms.Label lblPesquisar;
         private System.Windows.Forms.Label lblCodigo;
         private System.Windows.Forms.DataGridView dgvPedido;
-        private System.Windows.Forms.CheckBox checkBox1;
-        private System.Windows.Forms.CheckBox checkBox2;
-        private System.Windows.Forms.CheckBox checkBox3;
-        private System.Windows.Forms.CheckBox checkBox4;
+        private System.Windows.Forms.CheckBox chkQueijoSuico;
+        private System.Windows.Forms.CheckBox chkCostelaDesfiada;
+        private System.Windows.Forms.CheckBox chkFrangoDesfiado;
+        private System.Windows.Forms.CheckBox chkMolhoBarbecue;
         private System.Windows.Forms.GroupBox grpOpcionais;
         private System.Windows.Forms.TextBox txtCodigo;
         private System.Windows.Forms.TextBox txtTotal;
-        private System.Windows.Forms.TextBox txtPedido;
-        private System.Windows.Forms.TextBox txtOpcionais;
+        private System.Windows.Forms.TextBox txtValorPedido;
+        private System.Windows.Forms.TextBox txtValorOpcionais;
         private System.Windows.Forms.TextBox txtPesquisar;
         private System.Windows.Forms.Button btnSair;
         private System.Windows.Forms.Button btnCalcular;
