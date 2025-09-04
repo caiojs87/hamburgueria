@@ -29,5 +29,21 @@ namespace SistemaHamburgueria
             hamburgueria.Show();
             this.Hide();
         }
+
+        private void btnSair_Click(object sender, EventArgs e)
+        {
+            DialogResult sair = MessageBox.Show("Deseja sair?", "Sair", MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+            if (sair == DialogResult.No)
+            {
+                menu ped = new menu();
+                ped.Show();
+                this.Hide();
+
+            }
+            else
+            {
+                Application.Exit();
+            }
+        }
     }
 }
