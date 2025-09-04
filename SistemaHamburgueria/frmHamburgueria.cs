@@ -40,14 +40,24 @@ namespace SistemaHamburgueria
 
         private void frmHamburgueria_Load(object sender, EventArgs e)
         {
-            chkCostelaDesfiada.Checked = false;
-            chkFrangoDesfiado.Checked = false;
-            chkMolhoBarbecue.Checked = false;
+            cmbOpcaoHam.Items.Add(" X-Burguer - R$ 30,00");
+            cmbOpcaoHam.Items.Add(" X-Salada - R$ 20,00");
+            cmbOpcaoHam.Items.Add(" X-Bacon - R$ 30,00");
+            cmbOpcaoHam.Items.Add(" X Tudo - R$ 40,00");
+            cmbOpcaoHam.Items.Add(" Cheeseburger Duplo - R$ 50,00");
+
+        }
+
+        private void btnNovo_Click(object sender, EventArgs e)
+        {
             chkQueijoSuico.Checked = false;
+            chkMolhoBarbecue.Checked = false;
+            chkFrangoDesfiado.Checked = false;
+            chkCostelaDesfiada.Checked = false;
 
             txtValorOpcionais.Clear();
-            txtTotal.Clear();
             txtValorPedido.Clear();
+            txtTotal.Clear();
             cmbOpcaoHam.SelectedIndex = 0;
         }
     }
