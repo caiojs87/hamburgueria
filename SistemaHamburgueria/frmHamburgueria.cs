@@ -37,7 +37,56 @@ namespace SistemaHamburgueria
 
         private void btnCalcular_Click(object sender, EventArgs e)
         {
+            double valorHamburguer = 0, valorOpcao = 0, valorTotal = 0;
 
+
+            if (cmbOpcaoHam.SelectedIndex == 0)
+            {
+                valorHamburguer = 30;
+            }
+
+
+
+            else if (cmbOpcaoHam.SelectedIndex == 1)
+            {
+                valorHamburguer = 20;
+            }
+            else if (cmbOpcaoHam.SelectedIndex == 2)
+            {
+                valorHamburguer = 30;
+            }
+            else if (cmbOpcaoHam.SelectedIndex == 3)
+            {
+                valorHamburguer = 40;
+            }
+            else if (cmbOpcaoHam.SelectedIndex == 4)
+            {
+                valorHamburguer = 50;
+            }
+            if (chkCostelaDesfiada.Checked == true)
+            {
+                valorOpcao = valorOpcao + 9;
+            }
+            if (chkFrangoDesfiado.Checked == true)
+            {
+                valorOpcao = valorOpcao + 6;
+            }
+            if (chkMolhoBarbecue.Checked == true)
+            {
+                valorOpcao = valorOpcao + 3;
+            }
+            if (chkQueijoSuico.Checked == true)
+            {
+                valorOpcao = valorOpcao + 7;
+            }
+            else
+            {
+
+            }
+            valorTotal = valorHamburguer + valorOpcao;
+            txtValorPedido.Text = Convert.ToString(valorHamburguer);
+            txtValorOpcionais.Text = Convert.ToString(valorOpcao);
+            txtTotal.Text = Convert.ToString(valorTotal);
         }
 
         private void frmHamburgueria_Load(object sender, EventArgs e)
