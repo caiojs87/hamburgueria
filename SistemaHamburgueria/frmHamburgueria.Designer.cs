@@ -55,6 +55,7 @@
             // 
             // btnNovo
             // 
+            this.btnNovo.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnNovo.Location = new System.Drawing.Point(264, 388);
             this.btnNovo.Name = "btnNovo";
             this.btnNovo.Size = new System.Drawing.Size(84, 37);
@@ -65,55 +66,62 @@
             // 
             // cmbOpcaoHam
             // 
+            this.cmbOpcaoHam.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbOpcaoHam.FormattingEnabled = true;
-            this.cmbOpcaoHam.Location = new System.Drawing.Point(48, 36);
+            this.cmbOpcaoHam.Location = new System.Drawing.Point(12, 36);
             this.cmbOpcaoHam.Name = "cmbOpcaoHam";
-            this.cmbOpcaoHam.Size = new System.Drawing.Size(169, 21);
+            this.cmbOpcaoHam.Size = new System.Drawing.Size(221, 35);
             this.cmbOpcaoHam.TabIndex = 4;
             this.cmbOpcaoHam.Text = "OPÇÕES DE HAMBÚRGUER";
+            this.cmbOpcaoHam.SelectedIndexChanged += new System.EventHandler(this.cmbOpcaoHam_SelectedIndexChanged);
             // 
             // lblPedido
             // 
             this.lblPedido.AutoSize = true;
-            this.lblPedido.Location = new System.Drawing.Point(245, 39);
+            this.lblPedido.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPedido.Location = new System.Drawing.Point(243, 9);
             this.lblPedido.Name = "lblPedido";
-            this.lblPedido.Size = new System.Drawing.Size(81, 13);
+            this.lblPedido.Size = new System.Drawing.Size(124, 27);
             this.lblPedido.TabIndex = 5;
             this.lblPedido.Text = "Valor do pedido";
             // 
             // lblOpcionais
             // 
             this.lblOpcionais.AutoSize = true;
-            this.lblOpcionais.Location = new System.Drawing.Point(403, 44);
+            this.lblOpcionais.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblOpcionais.Location = new System.Drawing.Point(415, 9);
             this.lblOpcionais.Name = "lblOpcionais";
-            this.lblOpcionais.Size = new System.Drawing.Size(99, 13);
+            this.lblOpcionais.Size = new System.Drawing.Size(149, 27);
             this.lblOpcionais.TabIndex = 6;
             this.lblOpcionais.Text = "Valor dos opcionais";
             // 
             // lblTotal
             // 
             this.lblTotal.AutoSize = true;
-            this.lblTotal.Location = new System.Drawing.Point(600, 44);
+            this.lblTotal.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTotal.Location = new System.Drawing.Point(620, 9);
             this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(70, 13);
+            this.lblTotal.Size = new System.Drawing.Size(105, 27);
             this.lblTotal.TabIndex = 7;
             this.lblTotal.Text = "Valor a pagar";
             // 
             // lblPesquisar
             // 
             this.lblPesquisar.AutoSize = true;
-            this.lblPesquisar.Location = new System.Drawing.Point(539, 165);
+            this.lblPesquisar.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPesquisar.Location = new System.Drawing.Point(509, 161);
             this.lblPesquisar.Name = "lblPesquisar";
-            this.lblPesquisar.Size = new System.Drawing.Size(69, 13);
+            this.lblPesquisar.Size = new System.Drawing.Size(97, 27);
             this.lblPesquisar.TabIndex = 8;
             this.lblPesquisar.Text = "PESQUISAR";
             // 
             // lblCodigo
             // 
             this.lblCodigo.AutoSize = true;
-            this.lblCodigo.Location = new System.Drawing.Point(261, 161);
+            this.lblCodigo.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCodigo.Location = new System.Drawing.Point(259, 161);
             this.lblCodigo.Name = "lblCodigo";
-            this.lblCodigo.Size = new System.Drawing.Size(40, 13);
+            this.lblCodigo.Size = new System.Drawing.Size(60, 27);
             this.lblCodigo.TabIndex = 9;
             this.lblCodigo.Text = "Código";
             this.lblCodigo.Click += new System.EventHandler(this.label5_Click);
@@ -131,7 +139,7 @@
             this.chkQueijoSuico.AutoSize = true;
             this.chkQueijoSuico.Location = new System.Drawing.Point(6, 19);
             this.chkQueijoSuico.Name = "chkQueijoSuico";
-            this.chkQueijoSuico.Size = new System.Drawing.Size(84, 17);
+            this.chkQueijoSuico.Size = new System.Drawing.Size(117, 31);
             this.chkQueijoSuico.TabIndex = 11;
             this.chkQueijoSuico.Text = "Queijo suiço";
             this.chkQueijoSuico.UseVisualStyleBackColor = true;
@@ -141,7 +149,7 @@
             this.chkCostelaDesfiada.AutoSize = true;
             this.chkCostelaDesfiada.Location = new System.Drawing.Point(6, 42);
             this.chkCostelaDesfiada.Name = "chkCostelaDesfiada";
-            this.chkCostelaDesfiada.Size = new System.Drawing.Size(104, 17);
+            this.chkCostelaDesfiada.Size = new System.Drawing.Size(144, 31);
             this.chkCostelaDesfiada.TabIndex = 12;
             this.chkCostelaDesfiada.Text = "Costela desfiada";
             this.chkCostelaDesfiada.UseVisualStyleBackColor = true;
@@ -151,7 +159,7 @@
             this.chkFrangoDesfiado.AutoSize = true;
             this.chkFrangoDesfiado.Location = new System.Drawing.Point(6, 65);
             this.chkFrangoDesfiado.Name = "chkFrangoDesfiado";
-            this.chkFrangoDesfiado.Size = new System.Drawing.Size(102, 17);
+            this.chkFrangoDesfiado.Size = new System.Drawing.Size(142, 31);
             this.chkFrangoDesfiado.TabIndex = 13;
             this.chkFrangoDesfiado.Text = "Frango desfiado";
             this.chkFrangoDesfiado.UseVisualStyleBackColor = true;
@@ -161,7 +169,7 @@
             this.chkMolhoBarbecue.AutoSize = true;
             this.chkMolhoBarbecue.Location = new System.Drawing.Point(6, 88);
             this.chkMolhoBarbecue.Name = "chkMolhoBarbecue";
-            this.chkMolhoBarbecue.Size = new System.Drawing.Size(103, 17);
+            this.chkMolhoBarbecue.Size = new System.Drawing.Size(143, 31);
             this.chkMolhoBarbecue.TabIndex = 14;
             this.chkMolhoBarbecue.Text = "Molho barbecue";
             this.chkMolhoBarbecue.UseVisualStyleBackColor = true;
@@ -172,6 +180,7 @@
             this.grpOpcionais.Controls.Add(this.chkMolhoBarbecue);
             this.grpOpcionais.Controls.Add(this.chkCostelaDesfiada);
             this.grpOpcionais.Controls.Add(this.chkFrangoDesfiado);
+            this.grpOpcionais.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grpOpcionais.Location = new System.Drawing.Point(48, 232);
             this.grpOpcionais.Name = "grpOpcionais";
             this.grpOpcionais.Size = new System.Drawing.Size(200, 150);
@@ -182,42 +191,44 @@
             // 
             // txtCodigo
             // 
-            this.txtCodigo.Location = new System.Drawing.Point(351, 161);
+            this.txtCodigo.Location = new System.Drawing.Point(351, 165);
             this.txtCodigo.Name = "txtCodigo";
+            this.txtCodigo.ReadOnly = true;
             this.txtCodigo.Size = new System.Drawing.Size(100, 20);
             this.txtCodigo.TabIndex = 16;
             // 
             // txtTotal
             // 
-            this.txtTotal.Location = new System.Drawing.Point(603, 84);
+            this.txtTotal.Location = new System.Drawing.Point(625, 51);
             this.txtTotal.Name = "txtTotal";
             this.txtTotal.Size = new System.Drawing.Size(100, 20);
             this.txtTotal.TabIndex = 17;
             // 
             // txtValorPedido
             // 
-            this.txtValorPedido.Location = new System.Drawing.Point(248, 84);
+            this.txtValorPedido.Location = new System.Drawing.Point(248, 51);
             this.txtValorPedido.Name = "txtValorPedido";
-            this.txtValorPedido.Size = new System.Drawing.Size(100, 20);
+            this.txtValorPedido.Size = new System.Drawing.Size(119, 20);
             this.txtValorPedido.TabIndex = 18;
             // 
             // txtValorOpcionais
             // 
-            this.txtValorOpcionais.Location = new System.Drawing.Point(402, 84);
+            this.txtValorOpcionais.Location = new System.Drawing.Point(420, 51);
             this.txtValorOpcionais.Name = "txtValorOpcionais";
-            this.txtValorOpcionais.Size = new System.Drawing.Size(100, 20);
+            this.txtValorOpcionais.Size = new System.Drawing.Size(144, 20);
             this.txtValorOpcionais.TabIndex = 19;
             // 
             // txtPesquisar
             // 
-            this.txtPesquisar.Location = new System.Drawing.Point(625, 162);
+            this.txtPesquisar.Location = new System.Drawing.Point(625, 165);
             this.txtPesquisar.Name = "txtPesquisar";
-            this.txtPesquisar.Size = new System.Drawing.Size(100, 20);
+            this.txtPesquisar.Size = new System.Drawing.Size(121, 20);
             this.txtPesquisar.TabIndex = 20;
             this.txtPesquisar.TextChanged += new System.EventHandler(this.txtPesquisar_TextChanged);
             // 
             // btnSair
             // 
+            this.btnSair.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSair.Location = new System.Drawing.Point(588, 388);
             this.btnSair.Name = "btnSair";
             this.btnSair.Size = new System.Drawing.Size(84, 37);
@@ -228,6 +239,7 @@
             // 
             // btnCalcular
             // 
+            this.btnCalcular.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCalcular.Location = new System.Drawing.Point(480, 388);
             this.btnCalcular.Name = "btnCalcular";
             this.btnCalcular.Size = new System.Drawing.Size(84, 37);
@@ -238,6 +250,7 @@
             // 
             // btnSalvar
             // 
+            this.btnSalvar.Font = new System.Drawing.Font("Dubai", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSalvar.Location = new System.Drawing.Point(367, 388);
             this.btnSalvar.Name = "btnSalvar";
             this.btnSalvar.Size = new System.Drawing.Size(84, 37);
@@ -250,6 +263,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.RosyBrown;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.btnSalvar);
             this.Controls.Add(this.btnCalcular);
@@ -268,6 +282,7 @@
             this.Controls.Add(this.lblPedido);
             this.Controls.Add(this.cmbOpcaoHam);
             this.Controls.Add(this.btnNovo);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "frmHamburgueria";
             this.Text = "frmHamburgueria";
             this.Load += new System.EventHandler(this.frmHamburgueria_Load);

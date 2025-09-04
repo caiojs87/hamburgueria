@@ -205,6 +205,11 @@ namespace SistemaHamburgueria
             }
 
         }
+
+        private void cmbOpcaoHam_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
