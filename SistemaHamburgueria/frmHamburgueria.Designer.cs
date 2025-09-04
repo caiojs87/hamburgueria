@@ -1,0 +1,299 @@
+﻿namespace SistemaHamburgueria
+{
+    partial class frmHamburgueria
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.btnNovo = new System.Windows.Forms.Button();
+            this.cmbOpcaoHam = new System.Windows.Forms.ComboBox();
+            this.lblPedido = new System.Windows.Forms.Label();
+            this.lblOpcionais = new System.Windows.Forms.Label();
+            this.lblTotal = new System.Windows.Forms.Label();
+            this.lblPesquisar = new System.Windows.Forms.Label();
+            this.lblCodigo = new System.Windows.Forms.Label();
+            this.dgvPedido = new System.Windows.Forms.DataGridView();
+            this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.checkBox2 = new System.Windows.Forms.CheckBox();
+            this.checkBox3 = new System.Windows.Forms.CheckBox();
+            this.checkBox4 = new System.Windows.Forms.CheckBox();
+            this.grpOpcionais = new System.Windows.Forms.GroupBox();
+            this.txtCodigo = new System.Windows.Forms.TextBox();
+            this.txtTotal = new System.Windows.Forms.TextBox();
+            this.txtPedido = new System.Windows.Forms.TextBox();
+            this.txtOpcionais = new System.Windows.Forms.TextBox();
+            this.txtPesquisar = new System.Windows.Forms.TextBox();
+            this.btnSair = new System.Windows.Forms.Button();
+            this.btnCalcular = new System.Windows.Forms.Button();
+            this.btnSalvar = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPedido)).BeginInit();
+            this.grpOpcionais.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // btnNovo
+            // 
+            this.btnNovo.Location = new System.Drawing.Point(264, 388);
+            this.btnNovo.Name = "btnNovo";
+            this.btnNovo.Size = new System.Drawing.Size(84, 37);
+            this.btnNovo.TabIndex = 0;
+            this.btnNovo.Text = "Novo";
+            this.btnNovo.UseVisualStyleBackColor = true;
+            // 
+            // cmbOpcaoHam
+            // 
+            this.cmbOpcaoHam.FormattingEnabled = true;
+            this.cmbOpcaoHam.Location = new System.Drawing.Point(48, 36);
+            this.cmbOpcaoHam.Name = "cmbOpcaoHam";
+            this.cmbOpcaoHam.Size = new System.Drawing.Size(169, 21);
+            this.cmbOpcaoHam.TabIndex = 4;
+            this.cmbOpcaoHam.Text = "OPÇÕES DE HAMBÚRGUER";
+            // 
+            // lblPedido
+            // 
+            this.lblPedido.AutoSize = true;
+            this.lblPedido.Location = new System.Drawing.Point(245, 39);
+            this.lblPedido.Name = "lblPedido";
+            this.lblPedido.Size = new System.Drawing.Size(81, 13);
+            this.lblPedido.TabIndex = 5;
+            this.lblPedido.Text = "Valor do pedido";
+            // 
+            // lblOpcionais
+            // 
+            this.lblOpcionais.AutoSize = true;
+            this.lblOpcionais.Location = new System.Drawing.Point(403, 44);
+            this.lblOpcionais.Name = "lblOpcionais";
+            this.lblOpcionais.Size = new System.Drawing.Size(99, 13);
+            this.lblOpcionais.TabIndex = 6;
+            this.lblOpcionais.Text = "Valor dos opcionais";
+            // 
+            // lblTotal
+            // 
+            this.lblTotal.AutoSize = true;
+            this.lblTotal.Location = new System.Drawing.Point(600, 44);
+            this.lblTotal.Name = "lblTotal";
+            this.lblTotal.Size = new System.Drawing.Size(70, 13);
+            this.lblTotal.TabIndex = 7;
+            this.lblTotal.Text = "Valor a pagar";
+            // 
+            // lblPesquisar
+            // 
+            this.lblPesquisar.AutoSize = true;
+            this.lblPesquisar.Location = new System.Drawing.Point(539, 165);
+            this.lblPesquisar.Name = "lblPesquisar";
+            this.lblPesquisar.Size = new System.Drawing.Size(69, 13);
+            this.lblPesquisar.TabIndex = 8;
+            this.lblPesquisar.Text = "PESQUISAR";
+            // 
+            // lblCodigo
+            // 
+            this.lblCodigo.AutoSize = true;
+            this.lblCodigo.Location = new System.Drawing.Point(261, 161);
+            this.lblCodigo.Name = "lblCodigo";
+            this.lblCodigo.Size = new System.Drawing.Size(40, 13);
+            this.lblCodigo.TabIndex = 9;
+            this.lblCodigo.Text = "Código";
+            this.lblCodigo.Click += new System.EventHandler(this.label5_Click);
+            // 
+            // dgvPedido
+            // 
+            this.dgvPedido.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvPedido.Location = new System.Drawing.Point(264, 232);
+            this.dgvPedido.Name = "dgvPedido";
+            this.dgvPedido.Size = new System.Drawing.Size(408, 150);
+            this.dgvPedido.TabIndex = 10;
+            // 
+            // checkBox1
+            // 
+            this.checkBox1.AutoSize = true;
+            this.checkBox1.Location = new System.Drawing.Point(6, 19);
+            this.checkBox1.Name = "checkBox1";
+            this.checkBox1.Size = new System.Drawing.Size(15, 14);
+            this.checkBox1.TabIndex = 11;
+            this.checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // checkBox2
+            // 
+            this.checkBox2.AutoSize = true;
+            this.checkBox2.Location = new System.Drawing.Point(6, 42);
+            this.checkBox2.Name = "checkBox2";
+            this.checkBox2.Size = new System.Drawing.Size(80, 17);
+            this.checkBox2.TabIndex = 12;
+            this.checkBox2.Text = "checkBox2";
+            this.checkBox2.UseVisualStyleBackColor = true;
+            // 
+            // checkBox3
+            // 
+            this.checkBox3.AutoSize = true;
+            this.checkBox3.Location = new System.Drawing.Point(6, 65);
+            this.checkBox3.Name = "checkBox3";
+            this.checkBox3.Size = new System.Drawing.Size(80, 17);
+            this.checkBox3.TabIndex = 13;
+            this.checkBox3.Text = "checkBox3";
+            this.checkBox3.UseVisualStyleBackColor = true;
+            // 
+            // checkBox4
+            // 
+            this.checkBox4.AutoSize = true;
+            this.checkBox4.Location = new System.Drawing.Point(6, 88);
+            this.checkBox4.Name = "checkBox4";
+            this.checkBox4.Size = new System.Drawing.Size(80, 17);
+            this.checkBox4.TabIndex = 14;
+            this.checkBox4.Text = "checkBox4";
+            this.checkBox4.UseVisualStyleBackColor = true;
+            // 
+            // grpOpcionais
+            // 
+            this.grpOpcionais.Controls.Add(this.checkBox1);
+            this.grpOpcionais.Controls.Add(this.checkBox4);
+            this.grpOpcionais.Controls.Add(this.checkBox2);
+            this.grpOpcionais.Controls.Add(this.checkBox3);
+            this.grpOpcionais.Location = new System.Drawing.Point(48, 232);
+            this.grpOpcionais.Name = "grpOpcionais";
+            this.grpOpcionais.Size = new System.Drawing.Size(200, 150);
+            this.grpOpcionais.TabIndex = 15;
+            this.grpOpcionais.TabStop = false;
+            this.grpOpcionais.Text = "ESCOLHA OPCIONAIS";
+            this.grpOpcionais.Enter += new System.EventHandler(this.groupBox1_Enter);
+            // 
+            // txtCodigo
+            // 
+            this.txtCodigo.Location = new System.Drawing.Point(351, 161);
+            this.txtCodigo.Name = "txtCodigo";
+            this.txtCodigo.Size = new System.Drawing.Size(100, 20);
+            this.txtCodigo.TabIndex = 16;
+            // 
+            // txtTotal
+            // 
+            this.txtTotal.Location = new System.Drawing.Point(603, 84);
+            this.txtTotal.Name = "txtTotal";
+            this.txtTotal.Size = new System.Drawing.Size(100, 20);
+            this.txtTotal.TabIndex = 17;
+            // 
+            // txtPedido
+            // 
+            this.txtPedido.Location = new System.Drawing.Point(248, 84);
+            this.txtPedido.Name = "txtPedido";
+            this.txtPedido.Size = new System.Drawing.Size(100, 20);
+            this.txtPedido.TabIndex = 18;
+            // 
+            // txtOpcionais
+            // 
+            this.txtOpcionais.Location = new System.Drawing.Point(402, 84);
+            this.txtOpcionais.Name = "txtOpcionais";
+            this.txtOpcionais.Size = new System.Drawing.Size(100, 20);
+            this.txtOpcionais.TabIndex = 19;
+            // 
+            // txtPesquisar
+            // 
+            this.txtPesquisar.Location = new System.Drawing.Point(625, 162);
+            this.txtPesquisar.Name = "txtPesquisar";
+            this.txtPesquisar.Size = new System.Drawing.Size(100, 20);
+            this.txtPesquisar.TabIndex = 20;
+            // 
+            // btnSair
+            // 
+            this.btnSair.Location = new System.Drawing.Point(588, 388);
+            this.btnSair.Name = "btnSair";
+            this.btnSair.Size = new System.Drawing.Size(84, 37);
+            this.btnSair.TabIndex = 21;
+            this.btnSair.Text = "Sair";
+            this.btnSair.UseVisualStyleBackColor = true;
+            // 
+            // btnCalcular
+            // 
+            this.btnCalcular.Location = new System.Drawing.Point(480, 388);
+            this.btnCalcular.Name = "btnCalcular";
+            this.btnCalcular.Size = new System.Drawing.Size(84, 37);
+            this.btnCalcular.TabIndex = 22;
+            this.btnCalcular.Text = "Calcular";
+            this.btnCalcular.UseVisualStyleBackColor = true;
+            // 
+            // btnSalvar
+            // 
+            this.btnSalvar.Location = new System.Drawing.Point(367, 388);
+            this.btnSalvar.Name = "btnSalvar";
+            this.btnSalvar.Size = new System.Drawing.Size(84, 37);
+            this.btnSalvar.TabIndex = 23;
+            this.btnSalvar.Text = "Salvar";
+            this.btnSalvar.UseVisualStyleBackColor = true;
+            // 
+            // frmHamburgueria
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnSalvar);
+            this.Controls.Add(this.btnCalcular);
+            this.Controls.Add(this.btnSair);
+            this.Controls.Add(this.txtPesquisar);
+            this.Controls.Add(this.txtOpcionais);
+            this.Controls.Add(this.txtPedido);
+            this.Controls.Add(this.txtTotal);
+            this.Controls.Add(this.txtCodigo);
+            this.Controls.Add(this.grpOpcionais);
+            this.Controls.Add(this.dgvPedido);
+            this.Controls.Add(this.lblCodigo);
+            this.Controls.Add(this.lblPesquisar);
+            this.Controls.Add(this.lblTotal);
+            this.Controls.Add(this.lblOpcionais);
+            this.Controls.Add(this.lblPedido);
+            this.Controls.Add(this.cmbOpcaoHam);
+            this.Controls.Add(this.btnNovo);
+            this.Name = "frmHamburgueria";
+            this.Text = "frmHamburgueria";
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPedido)).EndInit();
+            this.grpOpcionais.ResumeLayout(false);
+            this.grpOpcionais.PerformLayout();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Button btnNovo;
+        private System.Windows.Forms.ComboBox cmbOpcaoHam;
+        private System.Windows.Forms.Label lblPedido;
+        private System.Windows.Forms.Label lblOpcionais;
+        private System.Windows.Forms.Label lblTotal;
+        private System.Windows.Forms.Label lblPesquisar;
+        private System.Windows.Forms.Label lblCodigo;
+        private System.Windows.Forms.DataGridView dgvPedido;
+        private System.Windows.Forms.CheckBox checkBox1;
+        private System.Windows.Forms.CheckBox checkBox2;
+        private System.Windows.Forms.CheckBox checkBox3;
+        private System.Windows.Forms.CheckBox checkBox4;
+        private System.Windows.Forms.GroupBox grpOpcionais;
+        private System.Windows.Forms.TextBox txtCodigo;
+        private System.Windows.Forms.TextBox txtTotal;
+        private System.Windows.Forms.TextBox txtPedido;
+        private System.Windows.Forms.TextBox txtOpcionais;
+        private System.Windows.Forms.TextBox txtPesquisar;
+        private System.Windows.Forms.Button btnSair;
+        private System.Windows.Forms.Button btnCalcular;
+        private System.Windows.Forms.Button btnSalvar;
+    }
+}
