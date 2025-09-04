@@ -21,5 +21,13 @@ namespace SistemaHamburgueria
         {
 
         }
+
+        private void btnEntrar_Click(object sender, EventArgs e)
+        {
+            frmHamburgueria hamburgueria = new frmHamburgueria();
+            
+            hamburgueria.Show();
+            this.Hide();
+        }
     }
 }
