@@ -16,7 +16,7 @@ namespace SistemaHamburgueria
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmHamburgueria());
+            Application.Run(new menu());
         }
     }
 }
