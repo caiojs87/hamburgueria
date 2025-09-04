@@ -266,6 +266,7 @@
             this.Controls.Add(this.btnNovo);
             this.Name = "frmHamburgueria";
             this.Text = "frmHamburgueria";
+            this.Load += new System.EventHandler(this.frmHamburgueria_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvPedido)).EndInit();
             this.grpOpcionais.ResumeLayout(false);
             this.grpOpcionais.PerformLayout();

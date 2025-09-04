@@ -37,5 +37,18 @@ namespace SistemaHamburgueria
         {
 
         }
+
+        private void frmHamburgueria_Load(object sender, EventArgs e)
+        {
+            chkCostelaDesfiada.Checked = false;
+            chkFrangoDesfiado.Checked = false;
+            chkMolhoBarbecue.Checked = false;
+            chkQueijoSuico.Checked = false;
+
+            txtValorOpcionais.Clear();
+            txtTotal.Clear();
+            txtValorPedido.Clear();
+            cmbOpcaoHam.SelectedIndex = 0;
+        }
     }
 }
